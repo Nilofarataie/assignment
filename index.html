@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="english">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css" >
+  <title>Inventory Registration Form</title>
+</head>
+<video id="video" autoplay muted loop>
+  <source src="video.mp4" type="video/mp4" >
+</video>
+<body>
+  <div id="all">
+  <div class="container">
+    <h2>Enter the Data!</h2>
+      <form id="userForm">
+      <label>Enter the item name:<br></label>
+      <input id="name" type="text" required>
+      <label>Enter the ID code:<br></label>
+      <input id="code" type="number" required>
+      <label>Quantity:<br></label>
+      <input id="units" type="number" required>
+      <label>Category:<br></label>
+      <input id="categ" type="text" required>
+      <label>Price of the product:<br></label>
+      <input id="price" type="number" required>
+      <button id="saveBtn" type="submit" disabled>Save the iformation</button>
+      </form>
+  </div>
+  <div id="info">
+    <p id="message"></p>
+
+    <h3>Inventory Database</h3>
+    <ul id="userList"></ul>
+    <div id ="line"></div>
+    </div>
+    </div>
+    <script src="file.js"></script>
+  </body>
+</html>
